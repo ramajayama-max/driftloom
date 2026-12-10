@@ -1,0 +1,50 @@
+# Original reference installer and extracted upstream payloads are research-only.
+/Hangly-win-x64-Setup.exe
+/reference/Hangly-Windows/
+/reference/binaries/
+
+# Credentials, private local configuration, and environment files.
+.env
+.env.*
+!.env.example
+.npmrc
+/.aws/
+/.ssh/
+/.codex/
+/.agents/
+/.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.credentials
+credentials.json
+secrets.json
+
+# Local dependency, compiler, test, and editor output.
+node_modules/
+coverage/
+.cache/
+.pytest_cache/
+target/
+build/
+out/
+*.pkg.tar.*
+*.flatpak
+*.AppImage
+*.qmlc
+*.jsc
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated outputs and local application state.
+/dist/*
+!/dist/.gitkeep
+*.core
+
+# Evidence and captures may contain proprietary metadata or local context.
+/research/EVIDENCE/*
+!/research/EVIDENCE/.gitkeep

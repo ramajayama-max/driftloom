@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "driftloom.desktop",
+  "name": "Driftloom",
+  "version": "0.2.0",
+  "author": "Driftloom contributors",
+  "license": "MIT",
+  "description": "A tiny interactive charm and rope experience in the Omarchy bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "integrations/omarchy/plugin/BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Driftloom",
+    "description": "Choose and play with a hanging charm",
+    "category": "Personal",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

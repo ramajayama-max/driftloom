@@ -1,0 +1,10 @@
+{
+  "appName": "Driftloom",
+  "omarchyPluginId": "driftloom.desktop",
+  "omarchyPluginVersion": "0.2.0",
+  "pluginManifest": "./manifest.json",
+  "pluginEntryPoint": "./integrations/omarchy/plugin/BarWidget.qml",
+  "researchDir": "./research",
+  "sourceDir": "./reference/Hangly-Windows",
+  "binaryDir": "./reference/binaries"
+}

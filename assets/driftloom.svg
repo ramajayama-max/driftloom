@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Driftloom icon">
+  <rect x="4" y="4" width="120" height="120" rx="34" fill="#172018"/>
+  <path d="M64 16v16c0 13-17 16-17 29 0 10 8 14 17 14s17 4 17 14c0 13-17 16-17 29v-9" fill="none" stroke="#c8d8a6" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="64" cy="92" r="18" fill="#dfd9bd" stroke="#f1ebcf" stroke-width="2"/>
+  <path d="M58 92c0-4 3-7 6-7s6 3 6 7-3 7-6 7-6-3-6-7Z" fill="#7a8569"/>
+  <circle cx="64" cy="27" r="4" fill="#d5c9a8"/>
+</svg>

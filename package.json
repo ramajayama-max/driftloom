@@ -1,0 +1,10 @@
+{
+  "name": "driftloom-omarchy-plugin",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/physics.test.mjs && node tests/omarchy-plugin.test.mjs && bash tests/quickshell-smoke.sh",
+    "check": "node --check tests/fixtures/physics-reference.js && node --check tests/omarchy-plugin.test.mjs"
+  }
+}
