@@ -16,7 +16,7 @@ Verified in the workspace: `omarchy plugin validate .`, JavaScript syntax checks
 
 The preview tool selected offscreen mode because `hyprctl` could not reach a compositor socket. Omarchy's `KeyboardPanel` wraps a Wayland layer-shell `PanelWindow`, which cannot be loaded by that offscreen preview; the same error appeared for the installed Clock widget. The live layer-shell popup, actual position, physical pointer events and disk-backed shell.json persistence remain unverified. The plugin was not installed or enabled.
 
-The local repository is initialized on `main` and configured with the owner-supplied `origin`. GitHub DNS lookup returned no address and the saved `gh` token is invalid, preventing remote verification and push. A real Omarchy plugin install and live bar interaction remain untested.
+The project was published to the owner-supplied `https://github.com/ramajayama-max/driftloom` repository on `main`. Git push succeeded, then `git fetch` verified that remote `main` exactly matches the local commit and contains 49 tracked files. A real Omarchy plugin install and live bar interaction remain untested.
 
 ## Classification
 

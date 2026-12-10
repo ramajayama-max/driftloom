@@ -12,4 +12,4 @@ npm run check
 npm test
 ```
 
-For meaningful UI verification, use a disposable Omarchy/Quickshell session and exercise the widget without changing the primary user's bar. The local repository is initialized on `main` with the owner-supplied GitHub URL as `origin`. Remote access is currently blocked by GitHub DNS failure; the saved `gh` token is also invalid.
+For meaningful UI verification, use a disposable Omarchy/Quickshell session and exercise the widget without changing the primary user's bar. The project repository is published at `https://github.com/ramajayama-max/driftloom`, with `main` tracking `origin/main`.

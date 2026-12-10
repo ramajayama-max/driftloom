@@ -14,4 +14,4 @@ Run `omarchy plugin validate .` from the repository root. Omarchy's Git installe
 
 ## Repository URL is missing
 
-The owner supplied `https://github.com/ramajayama-max/driftloom.git`. The local repository is initialized on `main` with that URL as `origin`, but GitHub DNS/API access failed from this environment and the saved `gh` token is invalid. Restore network access, authenticate with `gh auth login -h github.com`, verify the remote state with `git ls-remote --symref origin HEAD refs/heads/main`, then push with `git push -u origin main` only if the destination state is appropriate.
+The project is published at `https://github.com/ramajayama-max/driftloom`. If a future push fails due to DNS or authentication, restore network access, authenticate with `gh auth login -h github.com`, verify remote state with `git ls-remote --symref origin HEAD refs/heads/main`, then push with `git push -u origin main` only if the destination state is appropriate.

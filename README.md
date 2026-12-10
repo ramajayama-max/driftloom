@@ -73,6 +73,6 @@ Disabling removes the widget's bar entry but keeps its plugin files; removing it
 - This plugin requires the Omarchy Quickshell plugin host (developed against installed Omarchy 4.6.0) and is not a generic Waybar widget.
 - The panel includes original symbol charms, search and favorites; custom image import, multi-charm stacks, sound, tray behavior and Hangly's Windows desktop overlay are not part of this compact bar plugin.
 - Theme and display behavior have not been visually tested in a running Omarchy shell during this session.
-- The local project has been initialized on `main` with the supplied GitHub URL as `origin`. GitHub DNS is unavailable in this environment and the saved `gh` token is invalid, so remote verification and push remain blocked.
+- The initial project commit has been pushed to `main` at [ramajayama-max/driftloom](https://github.com/ramajayama-max/driftloom). Git verified the remote commit and all 49 tracked files after the push.
 
 See [CHANGELOG.md](CHANGELOG.md), [development](docs/DEVELOPMENT.md), and [testing](docs/TESTING.md).

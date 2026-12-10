@@ -11,7 +11,7 @@ omarchy plugin disable driftloom.desktop
 omarchy plugin remove driftloom.desktop
 ```
 
-`omarchy plugin install` aliases `add`. The command clones the repository root, validates its root manifest, and asks interactively for bar placement when enabled from a terminal. The default section is `right`. The repository URL was supplied by the owner; DNS and GitHub API access failed from this environment, so its remote contents were not verified. Root manifest validation succeeds locally; the plugin itself was not installed or enabled.
+`omarchy plugin install` aliases `add`. The command clones the repository root, validates its root manifest, and asks interactively for bar placement when enabled from a terminal. The default section is `right`. The owner-supplied repository is published at `https://github.com/ramajayama-max/driftloom`; Git verified the remote commit and file tree. Root manifest validation succeeds locally; the plugin itself was not installed or enabled.
 
 ## Behavior
 

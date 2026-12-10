@@ -17,7 +17,7 @@
 | Real popup QML preview | Blocked by no compositor | Preview uses offscreen mode because `hyprctl` cannot reach a socket; `KeyboardPanel` depends on Wayland `PanelWindow`/layer-shell and cannot load there |
 | Runtime popup / bar placement | Not run | Omarchy shell was not running; live bar changes are prohibited |
 | Install / enable / disable / remove | Not run | The plugin must remain uninstalled and inactive; command syntax was checked against installed Omarchy scripts |
-| Git remote verification / push | Blocked | GitHub DNS resolution failed; saved `gh` token is invalid. Local repository is initialized on `main` with `origin` configured. |
+| Git remote verification / push | Passed | `git fetch origin main` confirmed `origin/main` matches local `HEAD`; remote tree contains 49 tracked files. |
 
 ## Manual test matrix for a disposable Omarchy profile
 
